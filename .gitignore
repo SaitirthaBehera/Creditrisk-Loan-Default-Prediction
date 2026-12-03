@@ -1,0 +1,30 @@
+    # Python virtual environment (MOST IMPORTANT - kabhi push mat karna)
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Secrets & environment variables
+.env
+.streamlit/secrets.toml
+
+# MS Office temporary lock files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# OS junk files
+Thumbs.db
+.DS_Store
+
+# Dataset (~25 MB) - best practice: ignore karke README me Kaggle link dena
+# (Agar aap chahte ho ki teacher/teammate clone karte hi notebook run kar lein,
+# toh niche wali line hata sakte ho — 25 MB GitHub ke 100 MB limit ke andar hai)
+Loan_default.csv
